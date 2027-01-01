@@ -1,9 +1,9 @@
-# روز | Rooz
+# ToDo
 
 سورنا خیابانی — 40213413  
 اصول طراحی نرم‌افزار، میان‌ترم عملی فردی
 
-[گزارش فارسی](Rooz-40213413.pdf) · [نمودارها](docs/diagrams) · [نسخهٔ اولیه](https://github.com/Aneros/Rooz/tree/initial)
+[گزارش فارسی](ToDo-40213413.pdf) · [نمودارها](docs/diagrams) · [نسخهٔ اولیه](https://github.com/Aneros/ToDo/tree/initial)
 
 ## اجرا
 

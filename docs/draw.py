@@ -54,10 +54,10 @@ def route(y,tag,left,action,work,verb,right,alt=False):
 for i,(actor,a,b,c,d) in enumerate(stories,1):
  paths=alternatives[i-1]
  start(243+len(paths)*111)
- route(0,'MAIN   /   '+a,actor,'1. sends',objects[i-1],'to','Rooz')
- route(111,'2. '+b,'Rooz','3. returns',['Account created','Active session','Guest access','Board ID','Boards and counts','Removal result','New pending task','Task records','Updated task','Status result','Confirmed removal','Sorted tasks'][i-1],'to',('Guest' if i in (1,3) else 'Member'))
+ route(0,'MAIN   /   '+a,actor,'1. sends',objects[i-1],'to','ToDo')
+ route(111,'2. '+b,'ToDo','3. returns',['Account created','Active session','Guest access','Board ID','Boards and counts','Removal result','New pending task','Task records','Updated task','Status result','Confirmed removal','Sorted tasks'][i-1],'to',('Guest' if i in (1,3) else 'Member'))
  for j,(reason,result) in enumerate(paths):
-  route(230+j*111,'ALTERNATIVE '+str(j+1)+'   /   '+reason,'Rooz','A1. reports',result,'to',('Guest' if i==3 else actor),True)
+  route(230+j*111,'ALTERNATIVE '+str(j+1)+'   /   '+reason,'ToDo','A1. reports',result,'to',('Guest' if i==3 else actor),True)
  save('story%02d'%i)
 start(680)
 box(10,12,375,'«entity» Account','name : String {key}','secret : Secret','Account(String, Secret)')
@@ -164,10 +164,10 @@ for i,(a,b,t) in enumerate([(85,320,'drop(3)'),(320,810,'find(3) after owner()')
 save('sequence')
 
 start(420)
-route(0,'SIGNED OUT   /   commands 4–12','Guest','1. sends','Private request','to','Rooz')
-route(102,'2. Check session','Rooz','3. requires','New login','from','Guest')
-route(209,'MISSING OR FOREIGN ITEM   /   commands 6–11','Member','1. submits','Board or task ID','to','Rooz',True)
-route(310,'2. Check access','Rooz','3. reports','Item not found','to','Member',True)
+route(0,'SIGNED OUT   /   commands 4–12','Guest','1. sends','Private request','to','ToDo')
+route(102,'2. Check session','ToDo','3. requires','New login','from','Guest')
+route(209,'MISSING OR FOREIGN ITEM   /   commands 6–11','Member','1. submits','Board or task ID','to','ToDo',True)
+route(310,'2. Check access','ToDo','3. reports','Item not found','to','Member',True)
 save('guard')
 
 start(580)
