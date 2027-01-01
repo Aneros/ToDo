@@ -1,0 +1,38 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#171f2a;font:17px/1.94 "Geeza Pro",Arial,sans-serif}
+section{position:relative;width:210mm;height:296.8mm;padding:15mm 21mm 19mm;break-after:page}
+section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;font-size:14px;color:#425466;padding:5px 0;border-bottom:1px solid #536a7c}
+footer{position:absolute;bottom:10mm;left:21mm;right:21mm;border:0;border-top:1px solid #9aabb4}
+h2{font-size:25px;margin:19px 0 16px;line-height:1.55;color:#132e47}
+h3{font-size:19px;margin:16px 0 4px;color:#154564}
+figure{margin:13px 0 16px;text-align:center}img{display:block;margin:auto}
+figcaption{font-size:14px;color:#35495b;line-height:1.7;margin-top:8px}
+p{margin:9px 0;text-align:justify}
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.8;margin:14px 0;border-block:1.5px solid #293d51}
+th,td{text-align:right;padding:7px 9px;border-bottom:1px solid #c0cbd2}
+th{background:#edf1f4;border-bottom:1px solid #344d65}td:first-child{white-space:nowrap}tr:last-child td{border:0}
+a{color:#154564;text-decoration:underline;text-underline-offset:3px}
+pre{direction:ltr;text-align:left;background:#f4f6f7;border-left:2px solid #577089;padding:13px 11px;font:13.6px/1.75 Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font:13px Menlo}
+.cover{text-align:center;padding:24mm 22mm;font-size:21px;line-height:1.7}
+.cover article{margin:47px 0 33px;border-block:2px solid #213b54;padding:23px 0}
+.cover article div{font:19px Georgia}
+.cover h1{font-size:35px;line-height:1.65;color:#102f47;margin:17px 0}
+.cover strong,.cover small{display:block}
+.cover small{color:#415566;margin-top:15px;font-size:16px}
+.repo{margin-top:42px;font:17px Georgia}
+.toc{display:flex;gap:12px;align-items:baseline;color:#172734;text-decoration:none;font-size:16px;line-height:2.13}
+.toc i{flex:1;border-bottom:1px dotted #79818a}
+#p2 footer{justify-content:center}
+#p22 table,#p23 table,#p44 table,#p50 table{font-size:15px;line-height:1.62}
+#p22 td,#p23 td{padding:6px}
+#p22 td,#p23 td{padding:10px 7px;line-height:1.75;vertical-align:top}
+#p22 td:first-child,#p23 td:first-child{width:24%;white-space:normal}
+#p22 td:nth-child(2),#p23 td:nth-child(2){width:30%}
+#p22 td bdi bdi,#p23 td bdi bdi{font-size:13px;color:#154564}
+.cover{padding-top:16mm}
+.cover article{margin:29px 0 23px}
+.cover small{margin-top:11px}
+.cover img{margin-bottom:14px}

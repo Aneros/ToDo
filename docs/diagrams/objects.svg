@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="475" viewBox="0 0 900 475"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
 <rect x="280" y="5" width="340" height="94" rx="6" fill="#eff7f7" stroke="#347781"/>
-<text x="450.0" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">n : Account</text>
+<text text-decoration="underline" x="450.0" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">n : Account</text>
 <text x="450.0" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">name = n</text>
 <text x="450.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">secret = «redacted»</text>
 <rect x="20" y="172" width="400" height="94" rx="6" fill="#eff7f7" stroke="#347781"/>
-<text x="220.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">lab : Board</text>
+<text text-decoration="underline" x="220.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">lab : Board</text>
 <text x="220.0" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">id = 1   /   owner = n</text>
 <text x="220.0" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">name = Lab</text>
 <path d="M450 99L220 172" stroke="#326075" stroke-width="1.7" fill="none" />
 <rect x="20" y="334" width="400" height="120" rx="6" fill="#eff7f7" stroke="#347781"/>
-<text x="220.0" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">t1 : Task</text>
+<text text-decoration="underline" x="220.0" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">t1 : Task</text>
 <text x="220.0" y="389" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">id = 1   /   board = 1   /   title = x</text>
 <text x="220.0" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">priority = HIGH</text>
 <text x="220.0" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">due = 2032-02-29   /   done = false</text>
 <path d="M220 266L220 334" stroke="#326075" stroke-width="1.7" fill="none" />
 <rect x="480" y="172" width="400" height="94" rx="6" fill="#eff7f7" stroke="#347781"/>
-<text x="680.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">trip : Board</text>
+<text text-decoration="underline" x="680.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">trip : Board</text>
 <text x="680.0" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">id = 3   /   owner = n</text>
 <text x="680.0" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">name = Trip</text>
 <path d="M450 99L680 172" stroke="#326075" stroke-width="1.7" fill="none" />
 <rect x="480" y="334" width="400" height="120" rx="6" fill="#eff7f7" stroke="#347781"/>
-<text x="680.0" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">t2 : Task</text>
+<text text-decoration="underline" x="680.0" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">t2 : Task</text>
 <text x="680.0" y="389" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">id = 2   /   board = 3   /   title = x</text>
 <text x="680.0" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">priority = LOW</text>
 <text x="680.0" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">due = 2032-02-28   /   done = false</text>

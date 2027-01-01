@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="465" viewBox="0 0 900 465"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
 <rect x="5" y="10" width="210" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
 <text x="110.0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«component» app</text>
 <rect x="341" y="10" width="210" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
@@ -20,4 +20,7 @@
 <path d="M215 371L341 371" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
 <path d="M551 371L785 212" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
 <path d="M551 52L785 170" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M106 392L106 431" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M106 431L866 431" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M866 431L866 212" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
 </svg>

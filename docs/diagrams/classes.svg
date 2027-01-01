@@ -21,8 +21,8 @@
 <rect x="4" y="520" width="375" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
 <text x="191.5" y="546" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«interface» Identity</text>
 <text x="191.5" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ owner() : String</text>
-<path d="M190 520L190 475" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
-<path d="M180 475 L190 456 L200 475 Z" fill="white" stroke="#326075"/>
+<path d="M190 456L190 501" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M180 501 L190 520 L200 501 Z" fill="white" stroke="#326075"/>
 <rect x="443" y="258" width="453" height="380" rx="6" fill="#eff7f7" stroke="#347781"/>
 <text x="669.5" y="284" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Planner</text>
 <text x="669.5" y="313" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− clock : Clock   /   − access : Identity</text>
