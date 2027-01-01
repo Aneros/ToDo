@@ -1,0 +1,13 @@
+01 PASS trim, duplicate, length
+02 PASS guest after failure, login
+03 PASS 9 protected operations
+04 PASS 1..40, unique per owner
+05 PASS empty summaries, zero count
+07 PASS duplicate titles, priorities, leap date, limits
+08 PASS board scope and full records
+09 PASS atomic edit, clear date, block completed
+06 PASS remove empty, retain completed-only board
+10 PASS reject repeat, reopen, recount
+11 PASS cancel and remove in either state
+12 PASS 2032-03-01 Trip#2 Lab#3 Lab#1
+PASS isolation and unchanged records | checks=58
