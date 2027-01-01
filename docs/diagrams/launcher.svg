@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<rect x="277" y="9" width="346" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="450.0" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">app.Main</text>
+<text x="450.0" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ main(String[]) : void</text>
+<rect x="4" y="193" width="371" height="276" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="189.5" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">cli.Terminal</text>
+<text x="189.5" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− input : Scanner</text>
+<text x="189.5" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− access : Access</text>
+<text x="189.5" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− plan : Planner</text>
+<text x="189.5" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− ask(String) : String</text>
+<text x="189.5" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− id() : long</text>
+<text x="189.5" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− password() : String</text>
+<text x="189.5" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− show(Task) : void</text>
+<text x="189.5" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− execute(int) : void</text>
+<text x="189.5" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ run() : void</text>
+<rect x="570" y="173" width="323" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="731.5" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">service.Access</text>
+<text x="731.5" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ Access(Accounts)</text>
+<rect x="525" y="347" width="370" height="94" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="710.0" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">service.Planner</text>
+<text x="710.0" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ Planner(Identity, Clock,</text>
+<text x="710.0" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">Boards, Tasks)</text>
+<path d="M336 77L187 193" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M543 77L699 173" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M623 36L885 36" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M885 36L885 347" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M375 220L570 220" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M375 394L525 394" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+</svg>

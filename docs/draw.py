@@ -27,19 +27,37 @@ stories=[
 ('Member','Select a board','Find its tasks after access check','Show task details and status','Empty board → show empty state'),
 ('Member','Supply task ID and revisions','Validate a pending task replacement','Save all changes together','Done or invalid revision → preserve original'),
 ('Member','Choose task and target status','Compare with current status','Save new status for next count','Same status → reject request'),
-('Member','Select task for removal','Display owned task for confirmation','Confirm removal','Cancel → leave the task in its board'),
+('Member','Select task for removal','Check ownership and obtain confirmation','Receive confirmation and remove the task','Cancel → leave the task in its board'),
 ('Member','Request overdue work','Filter pending tasks due before today','Show by date then ID with board name','No matches → show empty state')]
+objects=['Credentials','Credentials','Session','Board name','Board summary','Board ID','Task details','Board ID','Task revision','Target status','Task ID','Overdue query']
+alternatives=[
+ [('Blank name or short password','Reject input'),('Name already in use','Keep existing account')],
+ [('Missing name or incorrect secret','Remain signed out')],
+ [('No active session','Require login')],
+ [('Length outside 1–40','Reject name'),('Duplicate within account','Keep boards unchanged')],
+ [('No owned boards','Show empty message')],
+ [('Board contains any task','Explain why removal failed')],
+ [('Bad title or priority','Reject task'),('Invalid or past deadline','Do not insert')],
+ [('No tasks in board','Show empty message')],
+ [('Invalid proposed fields','Discard all edits'),('Task already complete','Preserve old task')],
+ [('Status already set','Keep current status'),('Unknown menu value','Reject status')],
+ [('Confirmation withheld','Retain task')],
+ [('No qualifying deadlines','Show empty message')]]
+def route(y,tag,left,action,work,verb,right,alt=False):
+ color='#8b401f' if alt else '#145361'
+ txt(450,y+17,tag,17,color,True)
+ for x,w,t in [(3,155,left),(309,282,work),(730,167,right)]:
+  s.append(f'<rect x="{x}" y="{y+39}" width="{w}" height="55" rx="4" fill="white" stroke="{color}" stroke-width="1.6"/>')
+  txt(x+w/2,y+72,t,17,color,True)
+ for x,u,t in [(158,309,action),(591,730,verb)]:
+  line(x,y+72,u,y+72);txt((x+u)/2,y+60,t,16)
 for i,(actor,a,b,c,d) in enumerate(stories,1):
- start(294)
- box(10,6,176,actor);box(714,6,176,'Rooz')
- for x in [98,802]:line(x,48,x,285,False,True)
- for j,t in enumerate([a,b,c,d]):
-  y=90+61*j
-  if j==1:
-   line(802,y-24,854,y-24,False);line(854,y-24,854,y,False);line(854,y,802,y)
-  elif j==0 or (i==11 and j==2):line(98,y,802,y)
-  else:line(802,y,98,y)
-  txt(450,y-10,('ALT   ' if j==3 else str(j+1)+'   ')+t,20,'#a34424' if j==3 else '#16324a',True)
+ paths=alternatives[i-1]
+ start(243+len(paths)*111)
+ route(0,'MAIN   /   '+a,actor,'1. provides',objects[i-1],'2. to','Rooz')
+ route(111,b,'Rooz','3. returns',['Account created','Active session','Guest access','Board ID','Boards and counts','Removal result','New pending task','Task records','Updated task','Status result','Confirmed removal','Sorted tasks'][i-1],'4. to',('Guest' if i in (1,3) else 'Member'))
+ for j,(reason,result) in enumerate(paths):
+  route(230+j*111,'ALTERNATIVE '+str(j+1)+'   /   '+reason,'Rooz','A1. reports',result,'A2. to',actor,True)
  save('story%02d'%i)
 start(680)
 box(10,12,375,'«entity» Account','name : String {key}','secret : Secret','Account(String, Secret)')
@@ -93,6 +111,7 @@ for x,name,key in [(20,'Lab',1),(480,'Trip',3)]:
  line(450,99,x+200,172,False)
  box(x,334,400,'t'+str(1 if key==1 else 2)+' : Task','id = '+('1' if key==1 else '2')+f'   /   board = {key}   /   title = x','priority = '+('HIGH' if key==1 else 'LOW'),'due = 2032-02-'+('29' if key==1 else '28')+'   /   done = false')
  line(x+200,266,x+200,334,False)
+s=[v.replace('<text ', '<text text-decoration="underline" ') if ' : ' in v else v for v in s]
 save('objects')
 
 def dot(x,y,end=False):
@@ -140,3 +159,51 @@ for i,(a,b,t) in enumerate([(85,320,'drop(3)'),(320,810,'find(3) after owner()')
  line(a,y,b,y,True,b<a)
  txt((a+b)/2,y-9,str(i+1)+'. '+t,17,'#006863',True)
 save('sequence')
+
+start(420)
+route(0,'SIGNED OUT   /   commands 4–12','Guest','1. requests','Private operation','2. to','Rooz')
+route(102,'','Rooz','3. requires','New login','4. from','Guest')
+route(209,'MISSING OR FOREIGN ITEM   /   commands 6–11','Member','1. submits','Board or task ID','2. to','Rooz',True)
+route(310,'','Rooz','3. reports','Item not found','4. to','Member',True)
+save('guard')
+
+start(580)
+box(274,6,352,'RuntimeException')
+def inherit(x,y,u,v):
+ line(x,y,u,v+16,False)
+ s.append(f'<path d="M{u-9} {v+16}L{u} {v}L{u+9} {v+16}Z" fill="white" stroke="#326075"/>')
+box(15,159,394,'IllegalArgumentException','Rejected values and missing items')
+box(491,159,394,'IllegalStateException','Guest or unavailable service')
+inherit(212,159,344,48);inherit(688,159,556,48)
+box(15,332,394,'NumberFormatException','Malformed menu option or ID')
+box(491,332,394,'StorageFailure','+ StorageFailure(Throwable)')
+inherit(212,332,212,227);inherit(688,332,688,227)
+box(284,488,332,'Terminal','+ run() : void')
+line(325,488,215,400,True,True);line(575,488,680,400,True,True)
+save('errors')
+
+start(510)
+box(277,9,346,'app.Main','+ main(String[]) : void')
+box(4,193,371,'cli.Terminal','− input : Scanner','− access : Access','− plan : Planner','− ask(String) : String','− id() : long','− password() : String','− show(Task) : void','− execute(int) : void','+ run() : void')
+box(570,173,323,'service.Access','+ Access(Accounts)')
+box(525,347,370,'service.Planner','+ Planner(Identity, Clock,','Boards, Tasks)')
+line(336,77,187,193,True,True);line(543,77,699,173,True,True)
+line(623,36,885,36,False,True);line(885,36,885,347,True,True)
+line(375,220,570,220);line(375,394,525,394)
+save('launcher')
+
+start(750)
+dot(260,20);line(260,29,260,59)
+box(45,59,430,'Read task ID after authentication')
+for i,(guard,action,fail) in enumerate([('Visible task?','Display task and request confirmation','Reject missing or foreign ID'),('Confirmed?','Check ownership again in delete()','Report cancellation'),('Still owned?','Remove task by ID','Reject unavailable task')]):
+ y=171+i*191
+ line(260,y-70,260,y-41)
+ s.append(f'<path d="M260 {y-41}l143 41 -143 41 -143 -41Z" fill="#fff3dc" stroke="#976c30"/>')
+ txt(260,y+6,guard)
+ line(403,y,528,y);txt(463,y-9,'[no]')
+ box(528,y-21,290,fail)
+ line(818,y,854,y);dot(868,y,True)
+ line(260,y+41,260,y+79);txt(300,y+66,'[yes]')
+ box(45,y+79,430,action)
+line(260,674,260,709);dot(260,723,True)
+save('delete')
