@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="815" viewBox="0 0 900 815"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<rect x="295" y="5" width="310" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="450.0" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Main</text>
+<text x="450.0" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ main(String[]) : void</text>
+<path d="M450 73L450 119" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<rect x="295" y="119" width="310" height="120" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="450.0" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Terminal</text>
+<text x="450.0" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− input : Scanner</text>
+<text x="450.0" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ Terminal(Access, Planner)</text>
+<text x="450.0" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ run() : void</text>
+<path d="M295 184L190 258" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M605 184L668 258" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<rect x="4" y="258" width="375" height="198" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="191.5" y="284" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Access</text>
+<text x="191.5" y="313" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− current : String</text>
+<text x="191.5" y="339" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ Access(Accounts)</text>
+<text x="191.5" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ register(String, String) : void</text>
+<text x="191.5" y="391" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ login(String, String) : void</text>
+<text x="191.5" y="417" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ logout() : void</text>
+<text x="191.5" y="443" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ owner() : String</text>
+<rect x="4" y="520" width="375" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="191.5" y="546" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«interface» Identity</text>
+<text x="191.5" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ owner() : String</text>
+<path d="M190 520L190 475" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M180 475 L190 456 L200 475 Z" fill="white" stroke="#326075"/>
+<rect x="443" y="258" width="453" height="380" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="669.5" y="284" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Planner</text>
+<text x="669.5" y="313" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− clock : Clock   /   − access : Identity</text>
+<text x="669.5" y="339" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">− boards : Boards   /   − tasks : Tasks</text>
+<text x="669.5" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ Planner(Identity, Clock, Boards, Tasks)</text>
+<text x="669.5" y="391" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ create(String) : Board</text>
+<text x="669.5" y="417" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ summary() : List&lt;Summary&gt;</text>
+<text x="669.5" y="443" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ drop(long) : void</text>
+<text x="669.5" y="469" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ items(long) : List&lt;Task&gt;</text>
+<text x="669.5" y="495" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ task(long) : Task</text>
+<text x="669.5" y="521" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ add(long, String, String, String) : Task</text>
+<text x="669.5" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ edit(long, String, String, String) : void</text>
+<text x="669.5" y="573" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ status(long, boolean) : void</text>
+<text x="669.5" y="599" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ delete(long, boolean) : void</text>
+<text x="669.5" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">+ overdue() : List&lt;Late&gt;</text>
+<path d="M443 552L379 552" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<rect x="4" y="691" width="375" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="191.5" y="717" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«record» Summary</text>
+<text x="191.5" y="746" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">board : Board   /   pending : long</text>
+<rect x="443" y="691" width="453" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="669.5" y="717" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«record» Late</text>
+<text x="669.5" y="746" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">board : Board   /   task : Task</text>
+<path d="M669 638L669 691" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M490 638L333 691" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+</svg>

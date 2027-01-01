@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<rect x="5" y="32" width="125" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="67.5" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Access</text>
+<rect x="205" y="10" width="405" height="94" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="407.5" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«interface» Accounts</text>
+<text x="407.5" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">find(String) : Optional&lt;Account&gt;</text>
+<text x="407.5" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">insert(Account) : void</text>
+<rect x="665" y="20" width="230" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="780.0" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">MemoryAccounts</text>
+<text x="780.0" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">Map&lt;String, Account&gt;</text>
+<path d="M130 54L205 54" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M665 54L627 54" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M627 45L610 54L627 63Z" fill="white" stroke="#326075"/>
+<rect x="5" y="212" width="125" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="67.5" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Planner</text>
+<rect x="205" y="190" width="405" height="146" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="407.5" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«interface» Boards</text>
+<text x="407.5" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">find(long) : Optional&lt;Board&gt;</text>
+<text x="407.5" y="271" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">owned(String) : List&lt;Board&gt;</text>
+<text x="407.5" y="297" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">create(String, BoardName) : Board</text>
+<text x="407.5" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">remove(long) : void</text>
+<rect x="665" y="200" width="230" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="780.0" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">MemoryBoards</text>
+<text x="780.0" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">Map&lt;Long, Board&gt;</text>
+<path d="M130 234L205 234" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M665 234L627 234" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M627 225L610 234L627 243Z" fill="white" stroke="#326075"/>
+<rect x="5" y="422" width="125" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="67.5" y="448" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Planner</text>
+<rect x="205" y="400" width="405" height="172" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="407.5" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«interface» Tasks</text>
+<text x="407.5" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">find(long) : Optional&lt;Task&gt;</text>
+<text x="407.5" y="481" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">in(long) : List&lt;Task&gt;</text>
+<text x="407.5" y="507" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">create(long, Title, Priority, LocalDate) : Task</text>
+<text x="407.5" y="533" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">replace(Task) : void</text>
+<text x="407.5" y="559" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">remove(long) : void</text>
+<rect x="665" y="410" width="230" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="780.0" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">MemoryTasks</text>
+<text x="780.0" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">Map&lt;Long, Task&gt;</text>
+<path d="M130 444L205 444" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M665 444L627 444" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M627 435L610 444L627 453Z" fill="white" stroke="#326075"/>
+</svg>

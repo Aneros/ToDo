@@ -55,3 +55,88 @@ box(575,392,315,'«value» Title','value : String','Title(String)')
 box(575,555,315,'«enum» Priority','LOW   MEDIUM   HIGH')
 for y in [465,586]:line(470,y,575,y);txt(523,y-10,'1     1')
 save('domain')
+
+# Application classes and constructor dependencies
+start(815)
+box(295,5,310,'Main','+ main(String[]) : void')
+line(450,73,450,119,True,True)
+box(295,119,310,'Terminal','− input : Scanner','+ Terminal(Access, Planner)','+ run() : void')
+line(295,184,190,258);line(605,184,668,258)
+box(4,258,375,'Access','− current : String','+ Access(Accounts)','+ register(String, String) : void','+ login(String, String) : void','+ logout() : void','+ owner() : String')
+box(4,520,375,'«interface» Identity','+ owner() : String')
+line(190,520,190,475,False,True)
+s.append('<path d="M180 475 L190 456 L200 475 Z" fill="white" stroke="#326075"/>')
+box(443,258,453,'Planner','− clock : Clock   /   − access : Identity','− boards : Boards   /   − tasks : Tasks','+ Planner(Identity, Clock, Boards, Tasks)','+ create(String) : Board','+ summary() : List<Summary>','+ drop(long) : void','+ items(long) : List<Task>','+ task(long) : Task','+ add(long, String, String, String) : Task','+ edit(long, String, String, String) : void','+ status(long, boolean) : void','+ delete(long, boolean) : void','+ overdue() : List<Late>')
+line(443,552,379,552)
+box(4,691,375,'«record» Summary','board : Board   /   pending : long')
+box(443,691,453,'«record» Late','board : Board   /   task : Task')
+line(669,638,669,691,True,True);line(490,638,333,691,True,True)
+save('classes')
+
+start(620)
+for y,service,port,ops,store in [
+ (10,'Access','Accounts',['find(String) : Optional<Account>','insert(Account) : void'],'Map<String, Account>'),
+ (190,'Planner','Boards',['find(long) : Optional<Board>','owned(String) : List<Board>','create(String, BoardName) : Board','remove(long) : void'],'Map<Long, Board>'),
+ (400,'Planner','Tasks',['find(long) : Optional<Task>','in(long) : List<Task>','create(long, Title, Priority, LocalDate) : Task','replace(Task) : void','remove(long) : void'],'Map<Long, Task>')]:
+ box(5,y+22,125,service)
+ box(205,y,405,'«interface» '+port,*ops)
+ box(665,y+10,230,'Memory'+port,store)
+ line(130,y+44,205,y+44)
+ line(665,y+44,627,y+44,False,True)
+ s.append(f'<path d="M627 {y+35}L610 {y+44}L627 {y+53}Z" fill="white" stroke="#326075"/>')
+save('ports')
+
+start(475)
+box(280,5,340,'n : Account','name = n','secret = «redacted»')
+for x,name,key in [(20,'Lab',1),(480,'Trip',3)]:
+ box(x,172,400,name.lower()+' : Board',f'id = {key}   /   owner = n','name = '+name)
+ line(450,99,x+200,172,False)
+ box(x,334,400,'t'+str(1 if key==1 else 2)+' : Task','id = '+('1' if key==1 else '2')+f'   /   board = {key}   /   title = x','priority = '+('HIGH' if key==1 else 'LOW'),'due = 2032-02-'+('29' if key==1 else '28')+'   /   done = false')
+ line(x+200,266,x+200,334,False)
+save('objects')
+
+def dot(x,y,end=False):
+ if end:s.append(f'<circle cx="{x}" cy="{y}" r="14" fill="white" stroke="#16324a" stroke-width="2"/>')
+ s.append(f'<circle cx="{x}" cy="{y}" r="9" fill="#16324a"/>')
+start(835)
+dot(250,14);line(250,23,250,51)
+box(50,51,400,'Read task ID after sign-in')
+line(250,93,250,129)
+for i,(label,fail) in enumerate([('Owned task?','Show missing item'),('Valid changes?','Keep original values'),('Pending?','Reject completed task')]):
+ y=180+204*i
+ s.append(f'<path d="M250 {y-51}l150 51 -150 51 -150 -51Z" fill="#fff3dc" stroke="#976c30"/>')
+ txt(250,y+6,label)
+ line(400,y,553,y);txt(475,y-10,'[no]')
+ box(553,y-21,265,fail)
+ line(818,y,855,y);dot(870,y,True)
+ line(250,y+51,250,y+90);txt(297,y+75,'[yes]')
+ box(50,y+90,400,['Show task and read edits','Call Task.revise with validated fields','Save replacement once'][i])
+ if i<2:line(250,y+132,250,y+153)
+line(250,720,250,764);dot(250,779,True)
+save('activity')
+
+start(430)
+for x,y,t in [(5,10,'app'),(341,10,'cli'),(341,170,'service'),(680,170,'model'),(5,350,'memory'),(341,350,'port')]:
+ box(x,y,210,'«component» '+t)
+for edge in [(215,31,341,31),(110,52,110,350),(446,52,446,170),(215,52,341,170),(551,191,680,191),(446,212,446,350),(215,371,341,371),(551,371,785,212),(551,52,785,170)]:
+ line(*edge,True,True)
+save('components')
+start(393)
+s.append('<rect x="10" y="5" width="880" height="380" fill="#f3f6fa" stroke="#16324a"/><rect x="340" y="78" width="510" height="266" fill="white" stroke="#326075"/>')
+txt(450,43,'«device» Personal computer',22)
+txt(595,112,'«execution environment» Java 17 JVM',19)
+box(37,161,245,'Terminal','UTF-8 stdin / stdout')
+box(388,149,410,'«artifact» build/main/*.class','app.Main')
+line(282,193,388,193)
+box(388,260,410,'JVM heap','Accounts, boards, tasks and session')
+line(593,217,593,260)
+save('deployment')
+
+start(615)
+for x,title in zip([85,320,565,810],[':Terminal',':Planner',':MemoryTasks',':MemoryBoards']):
+ box(x-83,5,166,title);line(x,47,x,610,False,True)
+for i,(a,b,t) in enumerate([(85,320,'drop(3)'),(320,810,'find(3) after owner()'),(810,320,'Optional<Board>'),(320,565,'in(3)'),(565,320,'empty list'),(320,810,'remove(3)'),(810,320,'return'),(320,85,'success')]):
+ y=104+i*65
+ line(a,y,b,y,True,b<a)
+ txt((a+b)/2,y-9,str(i+1)+'. '+t,17,'#006863',True)
+save('sequence')
