@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="393" viewBox="0 0 900 393"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<rect x="10" y="5" width="880" height="380" fill="#f3f6fa" stroke="#16324a"/><rect x="340" y="78" width="510" height="266" fill="white" stroke="#326075"/>
+<text x="450" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#16324a" font-weight="400">«device» Personal computer</text>
+<text x="595" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#16324a" font-weight="400">«execution environment» Java 17 JVM</text>
+<rect x="37" y="161" width="245" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="159.5" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Terminal</text>
+<text x="159.5" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">UTF-8 stdin / stdout</text>
+<rect x="388" y="149" width="410" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="593.0" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">«artifact» build/main/*.class</text>
+<text x="593.0" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">app.Main</text>
+<path d="M282 193L388 193" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<rect x="388" y="260" width="410" height="68" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="593.0" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">JVM heap</text>
+<text x="593.0" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">Accounts, boards, tasks and session</text>
+<path d="M593 217L593 260" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+</svg>

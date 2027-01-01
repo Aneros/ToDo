@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="294" viewBox="0 0 900 294"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<rect x="10" y="6" width="176" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="98.0" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Member</text>
+<rect x="714" y="6" width="176" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="802.0" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Rooz</text>
+<path d="M98 48L98 285" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M802 48L802 285" stroke="#326075" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M98 90L802 90" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="450" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#16324a" font-weight="700">1   Send board, title, priority and due date</text>
+<path d="M802 127L854 127" stroke="#326075" stroke-width="1.7" fill="none" />
+<path d="M854 127L854 151" stroke="#326075" stroke-width="1.7" fill="none" />
+<path d="M854 151L802 151" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="450" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#16324a" font-weight="700">2   Validate fields and board access</text>
+<path d="M802 212L98 212" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="450" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#16324a" font-weight="700">3   Create pending task with ID</text>
+<path d="M802 273L98 273" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="450" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#a34424" font-weight="700">ALT   Invalid title, priority or date → no insertion</text>
+</svg>
