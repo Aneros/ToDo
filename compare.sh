@@ -13,3 +13,5 @@ grep -F 'فهرست خالی نیست' build/after.menu
 grep -F 'لغو شد' build/after.menu
 grep -F 'ابتدا وارد شوید' build/after.menu
 echo 'PASS identical service results and terminal output'
+python3 test/audit.py build/initial/build/main build/main > build/audit.txt
+cat build/audit.txt
