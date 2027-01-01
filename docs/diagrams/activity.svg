@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="835" viewBox="0 0 900 835"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<circle cx="250" cy="14" r="9" fill="#16324a"/>
+<path d="M250 23L250 51" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<rect x="50" y="51" width="400" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="250.0" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Read task ID after sign-in</text>
+<path d="M250 93L250 129" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M250 129l150 51 -150 51 -150 -51Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="250" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Owned task?</text>
+<path d="M400 180L553 180" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="475" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="553" y="159" width="265" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="685.5" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Show missing item</text>
+<path d="M818 180L855 180" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="870" cy="180" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="870" cy="180" r="9" fill="#16324a"/>
+<path d="M250 231L250 270" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="297" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="50" y="270" width="400" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="250.0" y="296" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Show task and read edits</text>
+<path d="M250 312L250 333" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M250 333l150 51 -150 51 -150 -51Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="250" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Valid changes?</text>
+<path d="M400 384L553 384" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="475" y="374" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="553" y="363" width="265" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="685.5" y="389" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Keep original values</text>
+<path d="M818 384L855 384" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="870" cy="384" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="870" cy="384" r="9" fill="#16324a"/>
+<path d="M250 435L250 474" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="297" y="459" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="50" y="474" width="400" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="250.0" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Call Task.revise with validated fields</text>
+<path d="M250 516L250 537" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M250 537l150 51 -150 51 -150 -51Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="250" y="594" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Pending?</text>
+<path d="M400 588L553 588" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="475" y="578" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="553" y="567" width="265" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="685.5" y="593" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Reject completed task</text>
+<path d="M818 588L855 588" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="870" cy="588" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="870" cy="588" r="9" fill="#16324a"/>
+<path d="M250 639L250 678" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="297" y="663" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="50" y="678" width="400" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="250.0" y="704" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Save replacement once</text>
+<path d="M250 720L250 764" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="250" cy="779" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="250" cy="779" r="9" fill="#16324a"/>
+</svg>
