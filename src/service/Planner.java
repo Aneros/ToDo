@@ -1,42 +1,43 @@
 package service;
 
 import model.Domain.*;
+import port.*;
 import java.time.*;
 import java.time.format.DateTimeParseException;
 import java.util.*;
 
 public final class Planner {
-    private final Access access;
+    private final Identity access;
     private final Clock clock;
-    private final Map<Long, Board> boards = new LinkedHashMap<>();
-    private final Map<Long, Task> tasks = new LinkedHashMap<>();
-    private long nextBoard = 1, nextTask = 1;
+    private final Boards boards;
+    private final Tasks tasks;
 
-    public Planner(Access access, Clock clock) {
+    public Planner(Identity access, Clock clock, Boards boards, Tasks tasks) {
         this.access = access;
         this.clock = clock;
+        this.boards = boards;
+        this.tasks = tasks;
     }
 
     private IllegalArgumentException missing() { return new IllegalArgumentException("مورد یافت نشد"); }
 
     private Board board(long id) {
         String owner = access.owner();
-        Board b = boards.get(id);
-        if (b == null || !b.owner().equals(owner)) throw missing();
+        Board b = boards.find(id).orElseThrow(this::missing);
+        if (!b.owner().equals(owner)) throw missing();
         return b;
     }
 
     public Task task(long id) {
         access.owner();
-        Task t = tasks.get(id);
-        if (t == null) throw missing();
+        Task t = tasks.find(id).orElseThrow(this::missing);
         board(t.board());
         return t;
     }
 
     private List<Board> mine() {
         String owner = access.owner();
-        return boards.values().stream().filter(b -> b.owner().equals(owner)).toList();
+        return boards.owned(owner);
     }
 
     public Board create(String input) {
@@ -44,9 +45,7 @@ public final class Planner {
         var name = new BoardName(input);
         if (mine().stream().anyMatch(b -> b.name().equals(name)))
             throw new IllegalArgumentException("نام فهرست تکراری است");
-        Board b = new Board(nextBoard++, owner, name);
-        boards.put(b.id(), b);
-        return b;
+        return boards.create(owner, name);
     }
 
     public List<Summary> summary() {
@@ -61,7 +60,7 @@ public final class Planner {
 
     public List<Task> items(long id) {
         board(id);
-        return tasks.values().stream().filter(t -> t.board() == id).toList();
+        return tasks.in(id);
     }
 
     private Priority priority(String text) {
@@ -90,9 +89,7 @@ public final class Planner {
         Title title = new Title(input);
         Priority p = priority(rank);
         LocalDate due = deadline(date);
-        Task t = new Task(nextTask++, id, title, p, due, false);
-        tasks.put(t.id(), t);
-        return t;
+        return tasks.create(id, title, p, due);
     }
 
     public void edit(long id, String input, String rank, String date) {
@@ -100,11 +97,11 @@ public final class Planner {
         Task changed = old.revise(input.isEmpty() ? old.title() : new Title(input),
                 rank.isEmpty() ? old.priority() : priority(rank),
                 date.isEmpty() ? old.due() : deadline(date));
-        tasks.put(id, changed);
+        tasks.replace(changed);
     }
 
     public void status(long id, boolean done) {
-        tasks.put(id, task(id).status(done));
+        tasks.replace(task(id).status(done));
     }
 
     public void delete(long id, boolean confirmed) {

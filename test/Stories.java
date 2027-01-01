@@ -1,6 +1,7 @@
 import java.time.*;
 import java.util.*;
 import service.*;
+import memory.*;
 import model.Domain.*;
 
 public class Stories {
@@ -32,8 +33,8 @@ public class Stories {
 
     public static void main(String[] args) {
         Day day = new Day();
-        Access a = new Access();
-        Planner p = new Planner(a, day);
+        Access a = new Access(new MemoryAccounts());
+        Planner p = new Planner(a, day, new MemoryBoards(), new MemoryTasks());
         String pw = "test0001";
         reject(() -> a.register(" ", pw), "طول");
         reject(() -> a.register("n", "1234567"), "رمز");

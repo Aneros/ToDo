@@ -1,11 +1,13 @@
 package service;
 
 import model.Domain.*;
-import java.util.*;
+import port.Accounts;
 import static model.Domain.clean;
 
-public final class Access {
-    private final Map<String, Account> accounts = new HashMap<>();
+public final class Access implements Identity {
+    private final Accounts accounts;
+
+    public Access(Accounts accounts) { this.accounts = accounts; }
     private String current;
 
     private void guest() {
@@ -15,13 +17,13 @@ public final class Access {
     public void register(String input, String password) {
         guest();
         String name = clean(input, Integer.MAX_VALUE);
-        if (accounts.containsKey(name)) throw new IllegalArgumentException("نام کاربری تکراری است");
-        accounts.put(name, new Account(name, Secret.create(password)));
+        if (accounts.find(name).isPresent()) throw new IllegalArgumentException("نام کاربری تکراری است");
+        accounts.insert(new Account(name, Secret.create(password)));
     }
 
     public void login(String input, String password) {
         guest();
-        Account account = accounts.get(input.strip());
+        Account account = accounts.find(input.strip()).orElse(null);
         if (account == null || !account.secret().matches(password))
             throw new IllegalArgumentException("نام کاربری یا رمز اشتباه است");
         current = account.name();
