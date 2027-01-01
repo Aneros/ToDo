@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="750" viewBox="0 0 900 750"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" stroke="#326075" fill="none"/></marker></defs>
+<circle cx="260" cy="20" r="9" fill="#16324a"/>
+<path d="M260 29L260 59" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<rect x="45" y="59" width="430" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="260.0" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Read task ID after authentication</text>
+<path d="M260 101L260 130" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M260 130l143 41 -143 41 -143 -41Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="260" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Visible task?</text>
+<path d="M403 171L528 171" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="463" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="528" y="150" width="290" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="673.0" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Reject missing or foreign ID</text>
+<path d="M818 171L854 171" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="868" cy="171" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="868" cy="171" r="9" fill="#16324a"/>
+<path d="M260 212L260 250" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="300" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="45" y="250" width="430" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="260.0" y="276" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Display task and request confirmation</text>
+<path d="M260 292L260 321" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M260 321l143 41 -143 41 -143 -41Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="260" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Still owned?</text>
+<path d="M403 362L528 362" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="463" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="528" y="341" width="290" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="673.0" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Reject unavailable task</text>
+<path d="M818 362L854 362" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="868" cy="362" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="868" cy="362" r="9" fill="#16324a"/>
+<path d="M260 403L260 441" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="300" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="45" y="441" width="430" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="260.0" y="467" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Evaluate confirmation in delete()</text>
+<path d="M260 483L260 512" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<path d="M260 512l143 41 -143 41 -143 -41Z" fill="#fff3dc" stroke="#976c30"/>
+<text x="260" y="559" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">Confirmed?</text>
+<path d="M403 553L528 553" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="463" y="544" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[no]</text>
+<rect x="528" y="532" width="290" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="673.0" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Report cancellation</text>
+<path d="M818 553L854 553" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="868" cy="553" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="868" cy="553" r="9" fill="#16324a"/>
+<path d="M260 594L260 632" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<text x="300" y="619" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#16324a" font-weight="400">[yes]</text>
+<rect x="45" y="632" width="430" height="42" rx="6" fill="#eff7f7" stroke="#347781"/>
+<text x="260.0" y="658" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#006863" font-weight="700">Remove task by ID</text>
+<path d="M260 674L260 709" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
+<circle cx="260" cy="723" r="14" fill="white" stroke="#16324a" stroke-width="2"/>
+<circle cx="260" cy="723" r="9" fill="#16324a"/>
+</svg>
