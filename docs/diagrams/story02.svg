@@ -7,10 +7,10 @@
 <rect x="730" y="39" width="167" height="55" rx="4" fill="white" stroke="#145361" stroke-width="1.6"/>
 <text x="813.5" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#145361" font-weight="700">Rooz</text>
 <path d="M158 72L309 72" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
-<text x="233.5" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">1. provides</text>
+<text x="233.5" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">1. sends</text>
 <path d="M591 72L730 72" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
-<text x="660.5" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">2. to</text>
-<text x="450" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#145361" font-weight="700">Verify the stored secret</text>
+<text x="660.5" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">to</text>
+<text x="450" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#145361" font-weight="700">2. Verify the stored secret</text>
 <rect x="3" y="150" width="155" height="55" rx="4" fill="white" stroke="#145361" stroke-width="1.6"/>
 <text x="80.5" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#145361" font-weight="700">Rooz</text>
 <rect x="309" y="150" width="282" height="55" rx="4" fill="white" stroke="#145361" stroke-width="1.6"/>
@@ -20,16 +20,16 @@
 <path d="M158 183L309 183" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
 <text x="233.5" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">3. returns</text>
 <path d="M591 183L730 183" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
-<text x="660.5" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">4. to</text>
+<text x="660.5" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">to</text>
 <text x="450" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b401f" font-weight="700">ALTERNATIVE 1   /   Missing name or incorrect secret</text>
 <rect x="3" y="269" width="155" height="55" rx="4" fill="white" stroke="#8b401f" stroke-width="1.6"/>
 <text x="80.5" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b401f" font-weight="700">Rooz</text>
 <rect x="309" y="269" width="282" height="55" rx="4" fill="white" stroke="#8b401f" stroke-width="1.6"/>
-<text x="450.0" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b401f" font-weight="700">Remain signed out</text>
+<text x="450.0" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b401f" font-weight="700">Login failed</text>
 <rect x="730" y="269" width="167" height="55" rx="4" fill="white" stroke="#8b401f" stroke-width="1.6"/>
 <text x="813.5" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b401f" font-weight="700">Guest</text>
 <path d="M158 302L309 302" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
 <text x="233.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">A1. reports</text>
 <path d="M591 302L730 302" stroke="#326075" stroke-width="1.7" fill="none" marker-end="url(#a)" />
-<text x="660.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">A2. to</text>
+<text x="660.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#16324a" font-weight="400">to</text>
 </svg>

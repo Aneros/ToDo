@@ -29,20 +29,20 @@ stories=[
 ('Member','Choose task and target status','Compare with current status','Save new status for next count','Same status → reject request'),
 ('Member','Select task for removal','Check ownership and obtain confirmation','Receive confirmation and remove the task','Cancel → leave the task in its board'),
 ('Member','Request overdue work','Filter pending tasks due before today','Show by date then ID with board name','No matches → show empty state')]
-objects=['Credentials','Credentials','Session','Board name','Board summary','Board ID','Task details','Board ID','Task revision','Target status','Task ID','Overdue query']
+objects=['Credentials','Credentials','Sign-out request','Board name','Summary request','Board ID','Task details','Board ID','Task revision','Target status','Task ID','Overdue query']
 alternatives=[
- [('Blank name or short password','Reject input'),('Name already in use','Keep existing account')],
- [('Missing name or incorrect secret','Remain signed out')],
- [('No active session','Require login')],
- [('Length outside 1–40','Reject name'),('Duplicate within account','Keep boards unchanged')],
- [('No owned boards','Show empty message')],
- [('Board contains any task','Explain why removal failed')],
- [('Bad title or priority','Reject task'),('Invalid or past deadline','Do not insert')],
- [('No tasks in board','Show empty message')],
- [('Invalid proposed fields','Discard all edits'),('Task already complete','Preserve old task')],
- [('Status already set','Keep current status'),('Unknown menu value','Reject status')],
- [('Confirmation withheld','Retain task')],
- [('No qualifying deadlines','Show empty message')]]
+ [('Blank name or short password','Invalid input'),('Name already in use','Name unavailable')],
+ [('Missing name or incorrect secret','Login failed')],
+ [('No active session','Login required')],
+ [('Length outside 1–40','Invalid board name'),('Duplicate within account','Duplicate name')],
+ [('No owned boards','Empty result')],
+ [('Board contains any task','Board not empty')],
+ [('Bad title or priority','Invalid task'),('Invalid or past deadline','Invalid deadline')],
+ [('No tasks in board','Empty result')],
+ [('Invalid proposed fields','Invalid revision'),('Task already complete','Task already closed')],
+ [('Status already set','Repeated status'),('Unknown menu value','Invalid status')],
+ [('Confirmation withheld','Removal cancelled')],
+ [('No qualifying deadlines','Empty result')]]
 def route(y,tag,left,action,work,verb,right,alt=False):
  color='#8b401f' if alt else '#145361'
  txt(450,y+17,tag,17,color,True)
@@ -54,10 +54,10 @@ def route(y,tag,left,action,work,verb,right,alt=False):
 for i,(actor,a,b,c,d) in enumerate(stories,1):
  paths=alternatives[i-1]
  start(243+len(paths)*111)
- route(0,'MAIN   /   '+a,actor,'1. provides',objects[i-1],'2. to','Rooz')
- route(111,b,'Rooz','3. returns',['Account created','Active session','Guest access','Board ID','Boards and counts','Removal result','New pending task','Task records','Updated task','Status result','Confirmed removal','Sorted tasks'][i-1],'4. to',('Guest' if i in (1,3) else 'Member'))
+ route(0,'MAIN   /   '+a,actor,'1. sends',objects[i-1],'to','Rooz')
+ route(111,'2. '+b,'Rooz','3. returns',['Account created','Active session','Guest access','Board ID','Boards and counts','Removal result','New pending task','Task records','Updated task','Status result','Confirmed removal','Sorted tasks'][i-1],'to',('Guest' if i in (1,3) else 'Member'))
  for j,(reason,result) in enumerate(paths):
-  route(230+j*111,'ALTERNATIVE '+str(j+1)+'   /   '+reason,'Rooz','A1. reports',result,'A2. to',('Guest' if i==3 else actor),True)
+  route(230+j*111,'ALTERNATIVE '+str(j+1)+'   /   '+reason,'Rooz','A1. reports',result,'to',('Guest' if i==3 else actor),True)
  save('story%02d'%i)
 start(680)
 box(10,12,375,'«entity» Account','name : String {key}','secret : Secret','Account(String, Secret)')
@@ -164,10 +164,10 @@ for i,(a,b,t) in enumerate([(85,320,'drop(3)'),(320,810,'find(3) after owner()')
 save('sequence')
 
 start(420)
-route(0,'SIGNED OUT   /   commands 4–12','Guest','1. requests','Private operation','2. to','Rooz')
-route(102,'','Rooz','3. requires','New login','4. from','Guest')
-route(209,'MISSING OR FOREIGN ITEM   /   commands 6–11','Member','1. submits','Board or task ID','2. to','Rooz',True)
-route(310,'','Rooz','3. reports','Item not found','4. to','Member',True)
+route(0,'SIGNED OUT   /   commands 4–12','Guest','1. sends','Private request','to','Rooz')
+route(102,'2. Check session','Rooz','3. requires','New login','from','Guest')
+route(209,'MISSING OR FOREIGN ITEM   /   commands 6–11','Member','1. submits','Board or task ID','to','Rooz',True)
+route(310,'2. Check access','Rooz','3. reports','Item not found','to','Member',True)
 save('guard')
 
 start(580)
